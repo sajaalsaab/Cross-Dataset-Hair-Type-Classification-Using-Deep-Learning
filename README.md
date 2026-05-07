@@ -4,7 +4,7 @@ This repository contains the implementation of the research:
 
 **"Cross-Dataset Hair Type Classification Using Deep Learning: A Comparative Analysis of ANN, CNN, and Transformer-Based Models."**
 
-This study compares four deep learning models for hair type classification:
+The study investigates the effectiveness and generalization capability of multiple deep learning architectures for hair type classification under both single-dataset and cross-dataset evaluation settings. Four models are implemented and compared:
 
 - Artificial Neural Network (ANN)
 - VGG16
